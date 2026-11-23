@@ -7,3 +7,5 @@ I got to build this portfolio website for a creative photographer looking to get
 
 # Tech Stacks 
 React, GSAP animation libary for cool animation and transitions.
+
+https://github.com/user-attachments/assets/c8474ae7-49fe-4658-a067-46f355621fd6
